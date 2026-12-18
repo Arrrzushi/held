@@ -1,0 +1,73 @@
+{
+  "note": "Encrypted values made by the real contract on a test chain, for a made-up company.",
+  "name": "Marigold Looms",
+  "total": 10000,
+  "addsUp": "0xcb409238db9a635dfcd718ae0f79640a93a097c02eff0000000000007a690000",
+  "issued": 8000,
+  "holders": [
+    {
+      "name": "Devika Rao",
+      "address": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+      "handle": "0x63fa6f021855cbec2329812325235d401f3c722883ff0000000000007a690500",
+      "shares": 4000
+    },
+    {
+      "name": "Meera Nair",
+      "address": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+      "handle": "0x301f4796b36615b1603953f5c8aec8975ccbee180bff0000000000007a690500",
+      "shares": 1250
+    },
+    {
+      "name": "Kabir Anand",
+      "address": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+      "handle": "0x6317ad951d3866232010cdef25e7da3f5cc0afe93aff0000000000007a690500",
+      "shares": 800
+    },
+    {
+      "name": "Lucia Fernandes",
+      "address": "0x90F79bf6EB2c4f870365E785982E1f101E93b906",
+      "handle": "0x6a2db2791176abff1e27b236517daa46bd33d991d6ff0000000000007a690500",
+      "shares": 450
+    },
+    {
+      "name": "Old Mill Partners",
+      "address": "0x15d34AAf54267DB7D7c367839AAf71A00a2C6A65",
+      "handle": "0x92151c38e54c42e1e66b32e2786b49ae9559cf2b53ff0000000000007a690500",
+      "shares": 1500
+    }
+  ],
+  "unissued": {
+    "handle": "0x7e87c0d19ea84922e4fef2383601917ef999d2362dff0000000000007a690500",
+    "shares": 2000
+  },
+  "dividend": {
+    "rate": 1200000,
+    "rateHandle": "0xedc272196b77eca1f26faa271d0f8e4532460e1eaeff0000000000007a690500",
+    "costHandle": "0xe86a28caec89b8b85c065938dfa86ccb2139c6204cff0000000000007a690500",
+    "funded": "0x2c3fbd6e7f712657c00809ea323131f71aba7beb13ff0000000000007a690000",
+    "payouts": [
+      "0x473a407c1815bf1f5b985f2b175f41de5580a9319fff0000000000007a690500",
+      "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "0x609bc2a9c8b0ea2a69cf9d9c86827eadf51de5818bff0000000000007a690500",
+      "0x925e9d3b30324a04be41140bcd6e21ba77ab193648ff0000000000007a690500",
+      "0x0189e579145fafb35b8a173b04939e5b23a4e76075ff0000000000007a690500"
+    ]
+  },
+  "request": {
+    "amount": 100,
+    "handle": "0xaadedcb11d23f40380ba32c5a2fce2e113df9a6d33000000000000007a690500"
+  },
+  "proof": {
+    "atLeast": 1000,
+    "askHandle": "0xcd5d9e1bf661d297ffa7e78c827fe2143d9a5abc2cff0000000000007a690500",
+    "answerHandle": "0xa1479405a9e35e75733cfc8e0b81728f1e3ea98e71ff0000000000007a690000"
+  },
+  "auditor": {
+    "name": "Iqbal and Co, auditors",
+    "address": "0x9965507d1a55bcc2695c58ba16fb37d819b0a4dc"
+  },
+  "bank": {
+    "name": "Harbour Bank",
+    "address": "0x976ea74026e726554db657fa54763abd0c3a0aa9"
+  }
+}

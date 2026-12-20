@@ -48,7 +48,7 @@ In Held, each hidden amount becomes a pattern, drawn from the locked number itse
 
 ## Payday, and nobody peeks
 
-Meera opens her own shares and collects her part of the profit. Anyone can check that the money was really there. Nobody else sees how much she got.
+Meera opens her own shares and collects her part of the profit. Anyone can check that the money was really there. Only the founder, and an auditor they let in, can also see how much she got.
 
 <p align="center">
   <img src="docs/phone-2.webp" alt="On a phone, Meera sees 1,250 next to her own name and patterns next to everybody else" width="270">

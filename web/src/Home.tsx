@@ -77,7 +77,7 @@ export function Home({ go }: { go: (to: string) => void }) {
 
       <section className="pay">
         <img src="/img/dividend.webp" width="1415" height="628" alt="A dividend slip from the City of Birmingham, stamped Account credited, 1 October 1927" loading="lazy" />
-        <div><h2>Pay everyone their part of the profit</h2><p>The founder sets the money aside once. Each owner collects their own part, and nobody else can see how much it was. Anyone can check that the money was really there.</p></div>
+        <div><h2>Pay everyone their part of the profit</h2><p>The founder sets the money aside once. Each owner collects their own part, and only the founder, or an auditor they let in, can also see how much it was. Anyone can check that the money was really there.</p></div>
       </section>
 
       <section className="ask-bank">
